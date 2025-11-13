@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kairos 3.7</title>
+    <link rel="stylesheet" href="estilos.css" />
+    <link
+      rel="shortcut icon"
+      href="./Resources/KAIROS.png"
+      type="image/x-icon"
+      />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">Kairos3.7</div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav id="a">
+        <a href="./index.html#inicio">Inicio</a>
+        <a href="./index.html#nosotros">Nosotros</a>
+        <a href="./index.html#productos">Productos</a>
+        <a href="./contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+        <div class="contactooo">
+      <section class="contact" id="contacto">
+        <h2>Contáctanos</h2>
+        <form class="contactooo">
+          <input type="text" placeholder="Tu nombre" required />
+          <input type="email" placeholder="Tu correo electrónico" required />
+          <textarea rows="5" placeholder="Tu mensaje" required></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </div>
+
+
+      <div class="footer-bottom">
+        <div class="social-media">
+          <h4>redes</h4>
+          <a href="#"><i class="fab fa-twitter"> twitter</i></a>
+          <a
+            href="https://www.instagram.com/kairosoficial4/?hl=en"
+            target="_blank"
+            ><i class="fab fa-instagram">insta</i></a
+          >
+          <a href="#"><i class="fab fa-facebook-f">facebook</i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.getElementById("a");
+        nav.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
